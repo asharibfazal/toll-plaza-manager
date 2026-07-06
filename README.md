@@ -1,8 +1,8 @@
-# Toll Plaza Manager App 🚗💨
+# Toll Plaza Manager App 
 
 A comprehensive Flutter application designed to streamline operations at toll plazas. This app helps managers and staff efficiently track vehicle entries, manage toll collections, and monitor plaza activities in real-time.
 
-## 🚀 Features
+##  Features
 
 * **Vehicle Entry Tracking:** Record vehicle details, license plates, and entry times efficiently.
 * **Toll Collection:** Calculate and process toll fees based on vehicle type (Car, Truck, Bus, etc.).
@@ -11,7 +11,7 @@ A comprehensive Flutter application designed to streamline operations at toll pl
 * **Report Generation:** Export daily or monthly logs for auditing.
 * **Cross-Platform:** Runs smoothly on both Android and iOS.
 
-## 📸 Screenshots
+##  Screenshots
 
 |   |   |   |
 |:---:|:---:|:---:|
